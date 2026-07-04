@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@layer utilities {
+    .btn {
+        @apply border bg-gray-300 p-2 rounded cursor-pointer
+    }
+}
